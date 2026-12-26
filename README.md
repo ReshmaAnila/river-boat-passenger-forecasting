@@ -2,17 +2,9 @@
 
 [![Tests](https://github.com/ReshmaAnila/river-boat-passenger-forecasting/actions/workflows/tests.yml/badge.svg)](https://github.com/ReshmaAnila/river-boat-passenger-forecasting/actions/workflows/tests.yml)
 
-**How many passengers will be on board at each stop, and does the weather help predict it?**
+Predicting how many passengers will be on board at each stop, from boat journeys and hourly weather. It uses pandas, scikit-learn and XGBoost.
 
-A regression project that combines boat journey records with hourly weather, using **Python, pandas, scikit-learn and XGBoost**.
-
-## What a good forecast is for
-
-An operator could use this to plan staff, choose boat sizes and warn passengers about busy sailings. All of that happens before the boat arrives, so the forecast can only use what is known by then.
-
-That was the difficult part. The first model used boarding numbers from the same stop, and its scores gave no hint that anything was wrong.
-
-**Skills shown:** Python, XGBoost, joining journey and weather data, spotting data leakage, testing on later dates
+A forecast like this could help with planning staff or choosing which boat to send. That only works if it uses things you know before the boat arrives, and the first version didn't. The results below are from that version, and the section after them explains what was wrong.
 
 ## First results
 
@@ -24,7 +16,7 @@ That was the difficult part. The first model used boarding numbers from the same
 | Gradient boosting | 17.6 | 0.51 |
 | Linear regression | 24.8 | 0.19 |
 
-**These scores are probably too optimistic**, for the reasons below.
+These scores are probably too optimistic, for the reasons below.
 
 ## Why the first scores were too good
 
