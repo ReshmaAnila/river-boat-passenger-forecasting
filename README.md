@@ -6,6 +6,14 @@
 
 A regression project that combines boat journey records with hourly weather, using **Python, pandas, scikit-learn and XGBoost**.
 
+## What a good forecast is for
+
+An operator could use this to plan staff, choose boat sizes and warn passengers about busy sailings. All of that happens before the boat arrives, so the forecast can only use what is known by then.
+
+That was the difficult part. The first model used boarding numbers from the same stop, and its scores gave no hint that anything was wrong.
+
+**Skills shown:** Python, XGBoost, joining journey and weather data, spotting data leakage, testing on later dates
+
 ## First results
 
 | Model | Average error (passengers) | R² |
