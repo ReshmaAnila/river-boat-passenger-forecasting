@@ -6,7 +6,7 @@
 
 A regression project that combines boat journey records with hourly weather, using **Python, pandas, scikit-learn and XGBoost**.
 
-## Original results
+## First results
 
 | Model | Average error (passengers) | R² |
 |---|---:|---:|
@@ -18,7 +18,7 @@ A regression project that combines boat journey records with hourly weather, usi
 
 **These scores are probably too optimistic**, for the reasons below.
 
-## What I corrected afterwards
+## Why the first scores were too good
 
 | Problem in the notebook | Fix in [`src/forecast.py`](src/forecast.py) |
 |---|---|
